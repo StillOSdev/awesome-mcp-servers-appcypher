@@ -449,6 +449,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 🔒 <a name="security"></a>Security
 
+- [MCP Security Rules for CI](https://stillosdigitalholdings.com/f/mcp-rule-feed) - Detection rules for MCP bug classes taint scanners can't model — prompt injection, tool poisoning, rug pulls — running in your GitHub Actions CI.
+
 > Tools for security needs. Enables securing code, finding vulnerabilies.
 
 - <img src="https://semgrep.dev/favicon.ico" height="14"/> [Semgrep](https://github.com/semgrep/mcp) - A MCP server for using [Semgrep](https://github.com/semgrep/semgrep) to scan code for security vulnerabilities.
